@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewsWave - Global News Portal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Roboto+Slab:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand logo text-white">
+                    <i class="fas fa-satellite-dish"></i> 
+                    NewsWave
+                    <span class="tagline">Global News Portal</span>
+                    
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <i class="fas fa-bars text-white"></i>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#"><i class="fas fa-home"></i> Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#trending"><i class="fas fa-fire"></i> Trending</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#popular"><i class="fas fa-star"></i> Popular</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#video"><i class="fas fa-play-circle"></i> Video</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about"><i class="fas fa-info-circle"></i> About</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="d-flex align-items-center ms-3">
+                    <span class="pulse-dot"></span>
+                    <span class="me-2 d-none d-md-inline">API Active</span>
+                    <div class="badge bg-light text-primary">NewsAPI.org</div>
+                </div>
+            </div>
+        </nav>
+
+        <div class="hero-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <h1 class="hero-title">Stay Informed with <span class="highlight">Latest News</span></h1>
+                        <p class="hero-subtitle">Access thousands of news articles from trusted sources worldwide. Real-time updates 24/7.</p>
+                        
+                        <div class="stats-container">
+                            <div class="stat-item">
+                                <div class="stat-number">5000+</div>
+                                <div class="stat-label">News Sources</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">50+</div>
+                                <div class="stat-label">Countries</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">24/7</div>
+                                <div class="stat-label">Updates</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="search-hero">
+                            <h3><i class="fas fa-search"></i> Search Your Favorite News</h3>
+                            <div class="search-box">
+                                <input type="text" class="search-input" id="searchInput" placeholder="Technology, politics, sports, entertainment...">
+                                <button class="search-btn" id="searchBtn">
+                                    <i class="fas fa-search"></i> Search
+                                </button>
+                            </div>
+                            <div class="search-tips">
+                                <small><i class="fas fa-lightbulb"></i> Try: "AI", "Election 2024", or "Olympics"</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="section categories-section" id="categories">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-th-large"></i> News Categories</h2>
+                    <p>Browse news based on your preferred categories</p>
+                </div>
+                
+                <div class="categories-grid">
+                    <div class="category-card" data-category="technology">
+                        <div class="category-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <h4>Technology</h4>
+                        <p>AI, Gadgets, Innovation</p>
+                    </div>
+                    
+                    <div class="category-card" data-category="business">
+                        <div class="category-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4>Business</h4>
+                        <p>Economy, Markets, Startups</p>
+                    </div>
+                    
+                    <div class="category-card" data-category="sports">
+                        <div class="category-icon">
+                            <i class="fas fa-futbol"></i>
+                        </div>
+                        <h4>Sports</h4>
+                        <p>Football, Basketball, Olympics</p>
+                    </div>
+                    
+                    <div class="category-card" data-category="entertainment">
+                        <div class="category-icon">
+                            <i class="fas fa-film"></i>
+                        </div>
+                        <h4>Entertainment</h4>
+                        <p>Movies, Music, Celebrities</p>
+                    </div>
+                    
+                    <div class="category-card" data-category="health">
+                        <div class="category-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h4>Health</h4>
+                        <p>Medical, Fitness, Nutrition</p>
+                    </div>
+                    
+                    <div class="category-card" data-category="science">
+                        <div class="category-icon">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <h4>Science</h4>
+                        <p>Research, Discovery, Space</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section trending-section" id="trending">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-fire"></i> Trending News</h2>
+                    <p>Hot topics being discussed right now</p>
+                </div>
+                
+                <div class="trending-container">
+                    <div class="trending-list" id="trendingList">
+                        <div class="loading">
+                            <div class="loading-spinner"></div>
+                            <p>Loading trending news...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section news-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-newspaper"></i> Latest News</h2>
+                    <p>Latest updates from around the world</p>
+                </div>
+                
+                <div class="filters">
+                    <button class="filter-btn active" data-category="general">All</button>
+                    <button class="filter-btn" data-category="technology">Technology</button>
+                    <button class="filter-btn" data-category="business">Business</button>
+                    <button class="filter-btn" data-category="sports">Sports</button>
+                    <button class="filter-btn" data-category="entertainment">Entertainment</button>
+                    <button class="filter-btn" data-category="health">Health</button>
+                    <button class="filter-btn" data-category="science">Science</button>
+                </div>
+                
+                <div id="newsContainer" class="news-container">
+                    <div class="loading" id="loadingIndicator">
+                        <div class="loading-spinner"></div>
+                        <p>Loading latest news...</p>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-4">
+                    <button class="load-more" id="loadMoreBtn" style="display: none;">
+                        <i class="fas fa-sync-alt"></i> Load More
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section sources-section" id="popular">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-star"></i> Popular News Sources</h2>
+                    <p>Trusted media from various countries</p>
+                </div>
+                
+                <div class="sources-grid" id="sourcesGrid">
+                    <div class="loading">
+                        <div class="loading-spinner"></div>
+                        <p>Loading news sources...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section video-section" id="video">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-play-circle"></i> Video News</h2>
+                    <p>News in video format from various sources</p>
+                </div>
+                
+                <div class="video-grid" id="videoGrid">
+                    <div class="loading">
+                        <div class="loading-spinner"></div>
+                        <p>Loading video news...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="about-content">
+                            <h2>About NewsWave</h2>
+                            <p>NewsWave is a news aggregator platform that connects you with thousands of trusted news sources worldwide. We use advanced technology to deliver current news accurately and quickly.</p>
+                            
+                            <div class="features-list">
+                                <div class="feature-item">
+                                    <i class="fas fa-bolt"></i>
+                                    <div>
+                                        <h5>Real-time Updates</h5>
+                                        <p>News updated every minute from various sources</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="feature-item">
+                                    <i class="fas fa-globe"></i>
+                                    <div>
+                                        <h5>Global Coverage</h5>
+                                        <p>Covers news from 50+ countries in various languages</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="feature-item">
+                                    <i class="fas fa-filter"></i>
+                                    <div>
+                                        <h5>Smart Filters</h5>
+                                        <p>Filter news based on your interests and preferences</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="about-stats">
+                            <h3>NewsWave Statistics</h3>
+                            <div class="stats-cards">
+                                <div class="stat-card">
+                                    <div class="stat-number">10,000+</div>
+                                    <div class="stat-desc">Daily Articles</div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-number">5,000+</div>
+                                    <div class="stat-desc">News Sources</div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-number">50+</div>
+                                    <div class="stat-desc">Countries</div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-number">24/7</div>
+                                    <div class="stat-desc">Operation</div>
+                                </div>
+                            </div>
+                            
+                            <div class="api-info-card">
+                                <h5><i class="fas fa-database"></i> Powered by NewsAPI</h5>
+                                <p>Using NewsAPI.org for latest news data sources</p>
+                                <div class="progress">
+                                    <div class="progress-bar" id="apiUsageBar" role="progressbar" style="width: 25%"></div>
+                                </div>
+                                <small>API Usage: <span id="apiUsageText">25/100 requests</span></small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section newsletter-section">
+            <div class="container">
+                <div class="newsletter-card">
+                    <div class="row align-items-center">
+                        <div class="col-md-8">
+                            <h3><i class="fas fa-envelope"></i> Subscribe to Newsletter</h3>
+                            <p>Get daily news summary directly in your email</p>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="newsletter-form">
+                                <input type="email" class="form-control" id="newsletterEmail" placeholder="Your Email">
+                                <button class="btn-newsletter" id="subscribeBtn">Subscribe</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <div class="logo">
+                            <i class="fas fa-satellite-dish"></i> NewsWave
+                        </div>
+                        <p>Latest news portal connecting you with global information.</p>
+                        <div class="social-links">
+                            <a href="links.html"><i class="fab fa-twitter"></i></a>
+                            <a href="links.html"><i class="fab fa-facebook"></i></a>
+                            <a href="links.html"><i class="fab fa-instagram"></i></a>
+                            <a href="links.html"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-4">
+                    <h5>Categories</h5>
+                    <ul class="footer-links">
+                        <li><a href="links.html" data-category="technology">Technology</a></li>
+                        <li><a href="links.html" data-category="business">Business</a></li>
+                        <li><a href="links.html" data-category="sports">Sports</a></li>
+                        <li><a href="links.html" data-category="entertainment">Entertainment</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-4">
+                    <h5>More</h5>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="links.html">Privacy Policy</a></li>
+                        <li><a href="links.html">Terms of Service</a></li>
+                        <li><a href="links.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4 col-md-4">
+                    <h5>Contact</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i>dzakyabdh@gmail.com</li>
+                        <li><i class="fas fa-phone"></i>+62 819-9799-6893</li>
+                        <li><i class="fas fa-map-marker-alt"></i>Surabaya, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 NewsWave. All rights reserved. Built with <i class="text-danger">Cup Of Soda Gembira</i> using HTML, CSS, JavaScript, and NewsAPI</p>
+                <div class="api-credit">
+                    <small>Powered by <strong>NewsAPI.org</strong> | 1000 requests/day limit</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
